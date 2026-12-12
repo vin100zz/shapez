@@ -2,7 +2,7 @@ name: Publication GitHub Pages
 
 on:
   push:
-    branches: [claude/magical-planck-lmc2t8]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
